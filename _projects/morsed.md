@@ -4,7 +4,6 @@ status: Live
 project_type: Personal app
 summary: A dark-themed Morse code companion on .NET 11 MAUI for two-way translation, saved messages, character lookup, and history.
 platforms:
-- iOS
 - Android
 tech:
 - .NET 11 MAUI
