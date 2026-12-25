@@ -1,14 +1,12 @@
 ---
 title: Drawquarium
-status: In Review
+status: Live
 project_type: Personal app
 summary: A calm, creative aquarium client on .NET 11 MAUI and SkiaSharp for drawing fish, crabs, and plants with stencil overlays, tracking your tank roster, and watching them move.
 platforms:
 - Android
 tech:
 - .NET 11 MAUI
-- C#
-- SkiaSharp
 order: 8
 privacy_url: /privacy/drawquarium/
 terms_url: /terms/drawquarium/
@@ -29,7 +27,6 @@ Built so you can sketch fish, crabs, and plants with optional stencil guides, dr
 ### Under the Hood (Notebook Architecture)
 
 - **Baked Multi-Pen Sprites:** Strokes are baked onto a transparent `SKImage` (keeping an un-deformed base sprite for wiggling) so multi-colored pen work stays locked together at 60 FPS.
-- **Zero-Account, Local-First:** Drawings live locally in app storage with optional LAN/QR pairing to send creations between devices without requiring accounts.
 
 ### App Store Screenshots
 

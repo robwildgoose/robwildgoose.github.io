@@ -7,9 +7,6 @@ platforms:
 - Android
 tech:
 - .NET 11 MAUI
-- C#
-- CommunityToolkit.Mvvm
-- Morse Code
 order: 7
 privacy_url: /privacy/morsed/
 terms_url: /terms/morsed/
